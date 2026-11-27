@@ -6,8 +6,6 @@ Meu objetivo é evoluir cada vez mais no desenvolvimento de aplicações moderna
 
 ## Tecnologias e Ferramentas
 
-#### 🖥️ Front-end
-
 ![HTML5](https://img.shields.io/badge/-HTML5-232323?style=flat&labelColor=E34F26&logo=html5&logoColor=ffffff)
 ![CSS3](https://img.shields.io/badge/-CSS3-232323?style=flat&labelColor=1572B6&logo=css&logoColor=ffffff)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-232323?style=flat&labelColor=000000&logo=javascript&logoColor=F7DF1E) 
@@ -18,9 +16,6 @@ Meu objetivo é evoluir cada vez mais no desenvolvimento de aplicações moderna
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-232323?style=flat&labelColor=06B6D4&logo=tailwindcss&logoColor=ffffff)
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-232323?style=flat&labelColor=7952B3&logo=bootstrap&logoColor=ffffff)
 ![Sass](https://img.shields.io/badge/-Sass-232323?style=flat&labelColor=CC6699&logo=sass&logoColor=ffffff)
-
-#### ⚙️ Back-end
-
 ![Node.js](https://img.shields.io/badge/-Node.js-232323?style=flat&labelColor=000000&logo=nodedotjs&logoColor=339933)
 ![Express](https://img.shields.io/badge/-Express-232323?style=flat&labelColor=000000&logo=express&logoColor=ffffff)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-232323?style=flat&labelColor=4169E1&logo=postgresql&logoColor=ffffff)
